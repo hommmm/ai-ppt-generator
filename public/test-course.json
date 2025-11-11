@@ -1,0 +1,209 @@
+{
+  "document_metadata": {
+    "title": "Web Development Fundamentals",
+    "subject": "Computer Science",
+    "difficulty_level": "Intermediate",
+    "estimated_duration_minutes": 180
+  },
+  "chapters": [
+    {
+      "chapter_number": "1",
+      "title": "Introduction to HTML",
+      "difficulty_level": "easy",
+      "sections": [
+        {
+          "section_id": "1.1",
+          "section_number": "1.1",
+          "title": "HTML Basics and Structure",
+          "importance_score": 9,
+          "estimated_slides": 5,
+          "main_content": {
+            "introduction": {
+              "text": "Learn the fundamental building blocks of web pages. HTML (HyperText Markup Language) is the standard markup language for creating web pages. Understanding HTML is essential for any web developer.",
+              "difficulty_level": "easy"
+            },
+            "key_points": [
+              {
+                "point": "HTML uses tags to structure content on web pages"
+              },
+              {
+                "point": "Every HTML document starts with <!DOCTYPE html> declaration"
+              },
+              {
+                "point": "Elements can be nested to create complex page structures"
+              },
+              {
+                "point": "Semantic HTML improves accessibility and SEO"
+              }
+            ],
+            "worked_examples": [
+              {
+                "title": "Creating a Basic HTML Page"
+              }
+            ]
+          },
+          "knowledge_highlights": [
+            {
+              "content": "HTML5 introduced new semantic elements like <header>, <nav>, <article>"
+            },
+            {
+              "content": "Always close your tags properly to avoid rendering issues"
+            }
+          ]
+        },
+        {
+          "section_id": "1.2",
+          "section_number": "1.2",
+          "title": "HTML Forms and Input Elements",
+          "importance_score": 8,
+          "estimated_slides": 4,
+          "main_content": {
+            "introduction": {
+              "text": "Forms are essential for collecting user input. Learn how to create interactive forms with various input types, validation, and best practices for user experience.",
+              "difficulty_level": "medium"
+            },
+            "key_points": [
+              {
+                "point": "Forms use <form> element to collect user data"
+              },
+              {
+                "point": "Input types include text, email, password, checkbox, radio, and more"
+              },
+              {
+                "point": "Form validation can be done with HTML5 attributes"
+              }
+            ]
+          },
+          "knowledge_highlights": [
+            {
+              "content": "Use proper labels for accessibility"
+            },
+            {
+              "content": "The 'required' attribute provides built-in validation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": "2",
+      "title": "CSS Styling",
+      "difficulty_level": "medium",
+      "sections": [
+        {
+          "section_id": "2.1",
+          "section_number": "2.1",
+          "title": "CSS Fundamentals",
+          "importance_score": 10,
+          "estimated_slides": 6,
+          "main_content": {
+            "introduction": {
+              "text": "CSS (Cascading Style Sheets) is used to style and layout web pages. Master the fundamentals of CSS to create beautiful, responsive designs.",
+              "difficulty_level": "medium"
+            },
+            "key_points": [
+              {
+                "point": "CSS uses selectors to target HTML elements"
+              },
+              {
+                "point": "The box model is fundamental to understanding layout"
+              },
+              {
+                "point": "Flexbox and Grid are modern layout systems"
+              },
+              {
+                "point": "CSS variables make styles more maintainable"
+              },
+              {
+                "point": "Media queries enable responsive design"
+              }
+            ]
+          },
+          "knowledge_highlights": [
+            {
+              "content": "Specificity determines which styles are applied"
+            },
+            {
+              "content": "Use CSS custom properties for theming"
+            },
+            {
+              "content": "Modern CSS supports animations and transitions"
+            }
+          ]
+        },
+        {
+          "section_id": "2.2",
+          "section_number": "2.2",
+          "title": "Responsive Web Design",
+          "importance_score": 9,
+          "estimated_slides": 5,
+          "main_content": {
+            "introduction": {
+              "text": "Create websites that work seamlessly across all device sizes. Learn mobile-first design principles and responsive techniques.",
+              "difficulty_level": "medium"
+            },
+            "key_points": [
+              {
+                "point": "Mobile-first approach starts with smallest screens"
+              },
+              {
+                "point": "Viewport meta tag is essential for mobile responsiveness"
+              },
+              {
+                "point": "Use relative units (%, em, rem) instead of fixed pixels"
+              },
+              {
+                "point": "Test on real devices, not just browser dev tools"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "chapter_number": "3",
+      "title": "JavaScript Basics",
+      "difficulty_level": "hard",
+      "sections": [
+        {
+          "section_id": "3.1",
+          "section_number": "3.1",
+          "title": "JavaScript Fundamentals",
+          "importance_score": 10,
+          "estimated_slides": 7,
+          "main_content": {
+            "introduction": {
+              "text": "JavaScript brings interactivity to web pages. Learn variables, data types, functions, and control structures to start programming.",
+              "difficulty_level": "hard"
+            },
+            "key_points": [
+              {
+                "point": "Variables can be declared with var, let, or const"
+              },
+              {
+                "point": "JavaScript has dynamic typing"
+              },
+              {
+                "point": "Functions are first-class citizens"
+              },
+              {
+                "point": "Arrow functions provide concise syntax"
+              },
+              {
+                "point": "Async/await simplifies asynchronous code"
+              }
+            ]
+          },
+          "knowledge_highlights": [
+            {
+              "content": "Use 'const' by default, 'let' when reassignment is needed"
+            },
+            {
+              "content": "Avoid 'var' in modern JavaScript"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
